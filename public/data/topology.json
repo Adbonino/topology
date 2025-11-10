@@ -1,0 +1,16 @@
+{
+  "nodes": [
+    { "id": "router1", "label": "Router 1", "image": "/icons/router.png" },
+    { "id": "router2", "label": "Router 2", "image": "/icons/router.png" },
+    { "id": "router3", "label": "Router 3", "image": "/icons/router.png" },
+    { "id": "router4", "label": "Router 4", "image": "/icons/router.png" }
+  ],
+  "edges": [
+    { "source": "router1", "target": "router3", "sourceLabel": "Gig0/1", "targetLabel": "Gig0/0" },
+    { "source": "router1", "target": "router4", "sourceLabel": "Gig0/2", "targetLabel": "Gig0/0" },
+    { "source": "router1", "target": "router2", "sourceLabel": "Gig0/0", "targetLabel": "Gi0/0" },
+    { "source": "router2", "target": "router3", "sourceLabel": "Gig0/1", "targetLabel": "Gig0/1" },
+    { "source": "router2", "target": "router4", "sourceLabel": "Gig0/2", "targetLabel": "Gig0/1" },
+    { "source": "router3", "target": "router4", "sourceLabel": "Gig0/2", "targetLabel": "Gig0/2" }
+  ]
+}
